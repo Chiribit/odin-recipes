@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    font-family: "Georgia", serif; 
+}
+
+.mainCard {
+    text-align: center;
+    width: 500px;
+    margin: 16px auto;
+    border: 12px solid sienna;
+    background-color: burlywood;
+    color:sienna
+}
+
+.title {
+    margin: 12px auto;
+}
+
+.recipeList {
+    text-align: left;
+    list-style-type: none;
+    padding-inline-start: 0px;
+}
+
+.recipeItem {
+    padding: 6px;
+}
+
+.recipeItem:hover {
+    background-color:wheat
+}
+
+.recipeLink {
+    color:sienna;
+    text-decoration: none;
+}
+
+.recipeOdd {
+    background-color: bisque;
+}
